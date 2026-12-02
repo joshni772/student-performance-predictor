@@ -15,7 +15,6 @@ app = FastAPI(
     version="1.0.0",
 )
 
-
 frontend_origin = os.getenv("FRONTEND_ORIGIN")
 
 allowed_origins = [
@@ -33,7 +32,6 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
 )
-
 
 
 class PredictionRequest(BaseModel):

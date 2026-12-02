@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Performance Predictor
 
 A local, database-free student support dashboard based on the final two-input predictor in the attached notebook. The Next.js interface sends study hours and attendance to a FastAPI service, which returns the notebook's rule-based pass/fail result, indicator score, status labels, and suggestions.
@@ -82,3 +83,6 @@ student-performance-predictor/
 ```
 
 The app does not require a database, login, API key, or external service. The API can be configured for another local address with `NEXT_PUBLIC_API_BASE_URL` (see `frontend/.env.example`).
+=======
+# student-performance-predictor
+>>>>>>> bffab395ca82a79b9d365e39b7e734d28d2bc176

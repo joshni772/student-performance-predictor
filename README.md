@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+Preview for site :
+https://student-performance-predictor-puce.vercel.app/
 # Student Performance Predictor
 
 A local, database-free student support dashboard based on the final two-input predictor in the attached notebook. The Next.js interface sends study hours and attendance to a FastAPI service, which returns the notebook's rule-based pass/fail result, indicator score, status labels, and suggestions.
